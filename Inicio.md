@@ -1,0 +1,2 @@
+Bienvenido a la Wiki del proyecto "APIs y Funciones Jarro_Valle".
+Aquí encontrarás toda la información necesaria sobre las características actuales del producto, las futuras versiones planeadas y los detalles técnicos para aprovechar al máximo nuestra solución.
