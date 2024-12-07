@@ -1,0 +1,3 @@
+ - Backend: .NET Core 6.0.
+ - Base de Datos: MongoDB.
+ - Automatización: Docker, GitHub Actions.
