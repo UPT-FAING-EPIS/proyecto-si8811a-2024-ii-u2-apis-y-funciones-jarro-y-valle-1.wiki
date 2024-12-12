@@ -84,7 +84,7 @@ Se ha desarrollado un paquete NuGet para facilitar la integración de la API en 
 ### Instrucciones de Instalación
 Ejecute el siguiente comando para instalar el paquete:
 ```bash
-    dotnet add package NombreDelPaquete --version 1.0.0
+    dotnet tool install --global Eventos-JV --version 1.0.0
 ```
 
 ### Documentación del Paquete
